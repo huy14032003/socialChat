@@ -1,9 +1,22 @@
 import Card from "./common/Card";
+import Cardstory from "./common/Cardstory";
 import Chatbubble from "./common/Chatbubble";
 const Home = () => {
   return (
-    <div className="d-flex justify-content-center align-items-center">
-      <div className="d-flex justify-content-center flex-column align-items-center"  style={{width: "800px" }}>
+    <div className="d-flex gap-2 justify-content-center">
+      <div class="card">
+        <div class="card-body">
+          <ul className="list-unstyled">
+            <li>anh a gui loi moi ket ban </li>
+            <li>anh a gui loi moi ket ban </li>
+            <li>anh a gui loi moi ket ban </li>
+            <li>anh a gui loi moi ket ban </li>
+            <li>anh a gui loi moi ket ban </li>
+            <li>anh a gui loi moi ket ban </li>
+          </ul>
+        </div>
+      </div>
+      <div className="d-flex justify-content-center flex-column align-items-center">
         <div className="card card_header mb-3 w-100">
           <div className="card-body">
             <div className="upStatus d-flex justify-content-center align-items-center gap-2">
@@ -24,13 +37,21 @@ const Home = () => {
             </div>
           </div>
         </div>
-        <Card/>
-        <Card/>
-        <Card/>
-        <div className="position-fixed " style={{bottom:'2rem', right:"2rem"}}>
-            <Chatbubble/>
+        <div className="story d-flex justify-content-between align-items-center gap-3 mb-3">
+          <Cardstory />
+          <Cardstory />
+          <Cardstory />
+          <Cardstory />
+          <Cardstory />
+        </div>
+        <Card />
+        <Card />
+        <Card />
+        <div className="position-fixed " style={{ bottom: '2rem', right: "2rem" }}>
+          <Chatbubble />
         </div>
       </div>
+
     </div>
   );
 };

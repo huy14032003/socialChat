@@ -1,0 +1,9 @@
+.card_story {
+  height: 14rem !important;
+  min-width: 8rem !important;
+  max-width: 8rem !important;
+  width: 100% !important;
+}
+.card_story .name {
+  font-size: 10px;
+}
