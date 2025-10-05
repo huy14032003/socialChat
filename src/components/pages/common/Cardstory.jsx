@@ -1,34 +1,43 @@
-import React from 'react'
-import '../../../assets/css/card-story.css'
-const Cardstory = () => {
-    return (
-        <div>
-            <div className="card card_story position-relative ">
-                <div className="card-body p-0 d-flex justify-content-center">
-                    <div className="content bg-secondary overflow-hidden rounded-2" >
-                    </div>
-                    <div className="user bg-transparent position-absolute bottom-0">
-                        <div className="avatar">
-                            <i className="bg-transparent  d-flex justify-content-center align-items-center ">
-                                <svg className='border border-black rounded-5 p-1' xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
-                                    <g
-                                        fill="none"
-                                        stroke="currentColor"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        stroke-width="1.5">
-                                        <path d="M17 8.5a5 5 0 1 0-10 0a5 5 0 0 0 10 0" />
-                                        <path d="M19 20.5a7 7 0 1 0-14 0" />
-                                    </g>
-                                </svg>
-                            </i>
-                        </div>
-                        <div className="name ">Trần Quang Huy</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    )
-}
+import React from "react";
+import "../../../assets/css/card-story.css";
 
-export default Cardstory
+const Cardstory = ({ isAdd = false, name = "Trần Quang Huy", image }) => {
+  return (
+  <div className="card card_story">
+  {isAdd ? (
+    <div className="story-add">
+      <div className="add-icon">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          strokeWidth="1.5"
+          stroke="currentColor"
+          fill="none"
+        >
+          <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m8-8H4" />
+        </svg>
+      </div>
+      <span>Tạo tin</span>
+    </div>
+  ) : (
+    <>
+      <div
+        className="story-bg"
+        style={{ backgroundImage: `url(${image || "https://picsum.photos/200"})` }}
+      />
+      <div className="user d-flex justify-content-center align-items-center flex-column">
+        <div className="avatar">
+          <img src="https://i.pravatar.cc/60" alt="avatar" />
+        </div>
+        <div className="name">{name}</div>
+      </div>
+    </>
+  )}
+</div>
+
+  );
+};
+
+export default Cardstory;

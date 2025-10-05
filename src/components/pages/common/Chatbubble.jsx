@@ -6,7 +6,7 @@ const Chatbubble = () => {
 
   ]);
   const [input, setInput] = useState("");
-  const [openChatBox, setOpenChatBox] = useState(true);
+  const [openChatBox, setOpenChatBox] = useState(false);
   function closeChatBox() {
     const chatbox = document.querySelector(".chatbox");
     if (chatbox && openChatBox) {
@@ -25,7 +25,7 @@ const Chatbubble = () => {
   };
   return (
     <div className=''>
-      <div className="chatbox position-fixed bottom-0 end-0 m-3">
+      <div className="chatbox position-fixed bottom-0 end-0 m-3 d-none">
         <div className="card shadow">
           {/* Header */}
           <div className="chatbox_header d-flex justify-content-between align-items-center p-2 border-bottom">

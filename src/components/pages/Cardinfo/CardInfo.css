@@ -1,0 +1,8 @@
+.hover-bg:hover {
+  background-color: #e8e8e8 !important;
+  transition: 0.2s;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}

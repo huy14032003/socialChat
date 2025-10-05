@@ -1,19 +1,24 @@
+import CardInfo from "./Cardinfo/CardInfo";
+import Alertfrient from "./common/Alertfriend";
 import Card from "./common/Card";
 import Cardstory from "./common/Cardstory";
 import Chatbubble from "./common/Chatbubble";
+import StoryCarousel from "./story/StoryCarousel";
 const Home = () => {
   return (
-    <div className="d-flex gap-2 justify-content-center">
-      <div class="card">
-        <div class="card-body">
-          <ul className="list-unstyled">
-            <li>anh a gui loi moi ket ban </li>
-            <li>anh a gui loi moi ket ban </li>
-            <li>anh a gui loi moi ket ban </li>
-            <li>anh a gui loi moi ket ban </li>
-            <li>anh a gui loi moi ket ban </li>
-            <li>anh a gui loi moi ket ban </li>
-          </ul>
+    <div className="d-flex gap-3 justify-content-center">
+      <div className="card overflow-hidden overflow-y-hidden h-100">
+        <div className="card-body">
+          <div className="card-title d-flex justify-content-between align-items-center">
+            <span className="fw-bold">Friend Request</span>
+            <span className="text-primary fw-bold">See all</span>
+          </div>
+          <div className="d-flex flex-column gap-3">
+            <Alertfrient />
+            <Alertfrient />
+            <Alertfrient />
+            <Alertfrient />
+          </div>
         </div>
       </div>
       <div className="d-flex justify-content-center flex-column align-items-center">
@@ -37,21 +42,27 @@ const Home = () => {
             </div>
           </div>
         </div>
-        <div className="story d-flex justify-content-between align-items-center gap-3 mb-3">
-          <Cardstory />
-          <Cardstory />
-          <Cardstory />
-          <Cardstory />
-          <Cardstory />
+        <div className="story mb-3" style={{ maxWidth: "600px" }}>
+          <StoryCarousel />
         </div>
-        <Card />
-        <Card />
-        <Card />
-        <div className="position-fixed " style={{ bottom: '2rem', right: "2rem" }}>
-          <Chatbubble />
-        </div>
-      </div>
 
+        <Card />
+        <Card />
+        <Card />
+        <Card />
+        <Card />
+        <Card />
+        <Card />
+        <Card />
+        <Card />
+        <Card />
+      </div>
+      <div className=" d-flex justify-content-end">
+        <CardInfo />
+      </div>
+      <div className="position-fixed " style={{ bottom: "2rem", right: "2rem" }}>
+        <Chatbubble />
+      </div>
     </div>
   );
 };
